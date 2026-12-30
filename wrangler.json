@@ -1,0 +1,9 @@
+{
+  "name": "zahrozy-bot",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "d1_databases": [{ "binding": "DB", "database_name": "zahrozy-bot","database_id": "11539934-13eb-4bf7-b0f1-e72f85ee4355" }]
+}
